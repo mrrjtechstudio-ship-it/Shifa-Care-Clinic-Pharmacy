@@ -1,0 +1,6 @@
+{
+  "name": "Shifa Care Clinic & Pharmacy",
+  "description": "Integrated medical clinic check-up booking, online pharmacy store, prescription verification, POS billing, and clinic operations platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

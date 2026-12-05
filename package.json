@@ -1,0 +1,33 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "dev:next": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "tsx server.ts",
+    "lint": "tsc --noEmit",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts",
+    "clean": "rm -rf .next dist data/*.db*"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "dotenv": "^17.2.3",
+    "lucide-react": "^0.546.0",
+    "next": "^16.5.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
